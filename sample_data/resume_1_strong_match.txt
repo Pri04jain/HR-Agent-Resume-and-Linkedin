@@ -1,0 +1,40 @@
+PRIYA SHARMA
+priya.sharma@email.com | linkedin.com/in/priyasharma | github.com/priyasharma-ml
+
+SUMMARY
+Senior Machine Learning Engineer with 7 years of experience building production ML systems at scale. Deep expertise in recommendation systems, MLOps, and LLM applications. Led end-to-end ML platform development at two high-growth startups.
+
+WORK EXPERIENCE
+
+Senior ML Engineer — Shopify UK (London)
+March 2021 – Present (3 years 2 months)
+Domain: E-commerce / FinTech
+- Designed and deployed real-time product recommendation engine serving 50M+ requests/day (PyTorch, Triton Inference Server, Kubernetes)
+- Built MLOps platform from scratch using MLflow, Feast feature store, and Airflow — reduced model deployment time from 2 weeks to 1 day
+- Led LLM-powered product search using RAG (GPT-4, Weaviate vector DB) — +18% search conversion
+- Architected A/B testing framework enabling 30+ concurrent ML experiments
+- Mentored 3 junior ML engineers; contributed to hiring process
+
+ML Engineer — Monzo Bank (London)
+January 2018 – March 2021 (3 years 2 months)
+Domain: FinTech
+- Built fraud detection model (XGBoost + GNN) — reduced false positives by 34%
+- Developed real-time feature pipeline on Spark + Kafka serving <10ms p99 latency
+- Implemented model monitoring with drift detection, automated retraining triggers
+- Used GCP Vertex AI for model training and deployment
+
+EDUCATION
+MSc Computer Science (Machine Learning specialisation) — Imperial College London, 2017
+BSc Mathematics — University of Edinburgh, 2015
+
+SKILLS
+Python, PyTorch, TensorFlow, Scikit-learn, XGBoost, Spark, Airflow, Kafka, SQL (PostgreSQL, BigQuery), MLflow, Weights & Biases, Feast, Triton, Kubernetes, Docker, GCP, AWS SageMaker, LangChain, RAG, A/B Testing, Git
+
+CERTIFICATIONS
+- Google Professional Machine Learning Engineer (2023)
+- AWS Certified Machine Learning Specialty (2022)
+
+PROJECTS / PORTFOLIO
+- Open-source: "mlops-templates" (GitHub, 1.2k stars) — production MLOps templates for small teams
+- Technical blog: 12 posts on ML system design, 45k total reads
+- Kaggle: Top 3% overall, 2x Gold medals (NLP and tabular competitions)

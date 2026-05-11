@@ -1,0 +1,37 @@
+AMIR HASSAN
+amir.hassan@email.com | github.com/amirhassan
+
+SUMMARY
+ML Engineer with 5 years experience, strong Python and deep learning background. Currently at a Series B FinTech building fraud and risk models. Looking for a senior role at a larger scale company.
+
+EXPERIENCE
+
+ML Engineer — Zopa (London FinTech)
+2021 – Present (3 years)
+Domain: FinTech / Consumer lending
+- Built end-to-end deep learning pipeline for income verification (PyTorch) — 92% accuracy
+- Deployed models to AWS SageMaker with CI/CD via GitHub Actions
+- Implemented MLflow experiment tracking and model registry
+- Worked with Airflow DAGs for feature computation
+- A/B tested 5 model variants; delivered 12% improvement in approval rates
+
+ML Engineer — Babylon Health
+2019 – 2021 (2 years)
+Domain: Healthcare AI
+- NLP model for symptom classification using BERT fine-tuning (TensorFlow)
+- Built evaluation frameworks for clinical model safety
+- Containerised ML services with Docker, deployed on GCP
+
+EDUCATION
+BSc Computer Science — King's College London, 2019
+(Relevant modules: Machine Learning, Deep Learning, Distributed Systems)
+
+SKILLS
+Python, PyTorch, TensorFlow, scikit-learn, MLflow, AWS SageMaker, Airflow, Docker, SQL, Kubernetes (basic), Spark (learning), LangChain (personal projects with LLMs)
+
+CERTIFICATIONS
+AWS Certified Machine Learning Specialty (2022)
+
+PROJECTS
+- Side project: real-time sports prediction system (PyTorch + FastAPI + Redis)
+- Open source contributions to Hugging Face transformers

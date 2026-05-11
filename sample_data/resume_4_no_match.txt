@@ -1,0 +1,24 @@
+SOPHIE CHEN
+sophie.chen@outlook.com
+
+WORK HISTORY
+
+Frontend Developer — Sky Media (London)
+2020 – 2024 (4 years)
+- Built React and TypeScript web applications
+- REST API integration, Redux state management
+- Some Python scripting for automation
+- Led a team of 3 junior developers
+
+Junior Developer — Capgemini
+2018 – 2020
+- Java Spring Boot microservices
+- MySQL database design
+
+EDUCATION
+BSc Software Engineering — University of Manchester, 2018
+
+SKILLS
+React, TypeScript, JavaScript, Java, Python (basic), SQL, Git, AWS (EC2, S3), Docker
+
+I am very interested in machine learning and AI. I have been watching YouTube tutorials on neural networks and would love to make the transition into ML engineering.

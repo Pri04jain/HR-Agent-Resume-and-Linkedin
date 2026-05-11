@@ -1,0 +1,46 @@
+Senior Machine Learning Engineer
+
+About the Role
+We are looking for a Senior Machine Learning Engineer to join our AI Platform team. You will design, build, and deploy production ML systems that power recommendations, search, and personalisation features across our platform serving 10M+ users.
+
+Requirements
+
+Technical Skills (Required):
+- Python (5+ years): expert-level proficiency
+- Machine Learning: deep experience with supervised/unsupervised learning, model selection, evaluation
+- Deep Learning frameworks: PyTorch or TensorFlow (production experience required)
+- MLOps: experience deploying and monitoring ML models in production (MLflow, Weights & Biases, or similar)
+- Cloud: AWS or GCP (SageMaker, Vertex AI, or similar ML services)
+- Data engineering: Spark, Airflow, or equivalent pipeline tools
+- SQL: strong query optimisation skills
+- Feature stores and model serving infrastructure (e.g. Feast, Tecton, Triton)
+
+Technical Skills (Preferred):
+- Experience with LLMs, RAG systems, or generative AI in production
+- Kubernetes and containerisation (Docker)
+- Rust or Go for performance-critical inference services
+- A/B testing and experimentation frameworks
+
+Experience:
+- 5+ years of experience in machine learning engineering or a closely related role
+- Proven experience taking ML models from research to production
+- Experience in a high-scale consumer tech, FinTech, or e-commerce environment preferred
+
+Education:
+- Bachelor's degree in Computer Science, Mathematics, Statistics, or related STEM field required
+- Master's or PhD preferred but not required
+
+Certifications (nice to have):
+- AWS Certified Machine Learning Specialty
+- Google Professional Machine Learning Engineer
+
+Key Responsibilities:
+1. Design and implement end-to-end ML pipelines for recommendation and ranking systems
+2. Collaborate with data scientists to productionise experimental models at scale
+3. Build and maintain feature stores, model registries, and A/B testing infrastructure
+4. Monitor model performance, detect drift, and implement retraining pipelines
+5. Mentor junior engineers and contribute to ML platform architecture decisions
+6. Drive best practices for model evaluation, fairness, and responsible AI
+
+Compensation: £90,000 – £130,000 + equity + benefits
+Location: London (hybrid, 2 days in office)

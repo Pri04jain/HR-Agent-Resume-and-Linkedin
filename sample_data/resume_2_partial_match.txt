@@ -1,0 +1,34 @@
+JAMES OKAFOR
+james.okafor@gmail.com
+
+PROFESSIONAL EXPERIENCE
+
+Data Scientist — Lloyds Banking Group
+2020 – Present (4 years)
+- Built credit risk models using Python and scikit-learn
+- Developed customer churn prediction model (logistic regression, random forest)
+- Collaborated with engineering team for model deployment via REST API
+- SQL analysis on large customer datasets
+- Presented model results to senior stakeholders
+
+Junior Data Analyst — Accenture
+2018 – 2020 (2 years)
+- Data cleaning and exploratory analysis in Python (pandas, numpy)
+- Created dashboards in Tableau and Power BI
+- Some exposure to SQL Server and Excel automation
+
+EDUCATION
+BSc Computer Science — University of Birmingham, 2018
+
+SKILLS
+Python, scikit-learn, pandas, numpy, SQL, Tableau, Git, some TensorFlow experience from online courses, AWS (basic)
+
+CERTIFICATIONS
+- IBM Data Science Professional Certificate (Coursera, 2021)
+
+ABOUT ME
+I am passionate about data and am now looking to transition more fully into machine learning engineering. I have completed several online ML courses and am working on personal projects.
+
+PROJECTS
+- Personal project: Netflix recommendation system using collaborative filtering (Jupyter notebook)
+- Kaggle: participated in 3 competitions (no medals)

@@ -1,0 +1,37 @@
+MARCUS ALBRECHT
+marcus.albrecht@protonmail.com | github.com/marcusml | marcusml.dev
+
+EXPERIENCE
+
+Staff ML Engineer — Zalando (Berlin/Remote)
+2020 – Present (4+ years)
+Domain: E-commerce, Recommendation Systems
+- Architected the next-generation fashion recommendation platform: 2-stage retrieval+ranking (Faiss ANN + learning-to-rank), serving 30M users across 17 markets
+- Introduced Feast feature store company-wide; reduced feature duplication by 60%
+- Built model monitoring infrastructure (statistical tests, automated retraining on drift)
+- Tech lead for team of 6 ML engineers; defined engineering standards and onboarding
+- Deployed on GCP Vertex AI with Kubernetes; optimised inference with TensorRT (3× latency reduction)
+
+ML Engineer — Research Scientist crossover role — Spotify (Stockholm)
+2017 – 2020 (3 years)
+Domain: Music Recommendation & NLP
+- Published 2 papers on sequential recommendation models (RecSys 2018, 2019)
+- Built Podcast recommendation system (PyTorch) — increased podcast streams by 22%
+- Implemented large-scale Spark pipelines processing 1TB+ daily
+
+EDUCATION
+MSc Artificial Intelligence — KTH Royal Institute of Technology, 2017
+BSc Computer Science and Statistics — University of Freiburg, 2015
+
+SKILLS
+Python, PyTorch, TensorFlow/Keras, Rust, Spark, Kafka, Airflow, SQL (BigQuery, Redshift), GCP (Vertex AI, Cloud Run), AWS, Kubernetes, Docker, Feast, MLflow, Weights & Biases, Triton, Faiss, LangChain, OpenAI API, A/B testing
+
+CERTIFICATIONS
+- Google Professional ML Engineer (2022)
+- CKA (Certified Kubernetes Administrator)
+
+PUBLICATIONS / PORTFOLIO
+- RecSys 2018: "Sequential Self-Attentive Models for Music Recommendation"
+- RecSys 2019: "Cross-domain Transfer Learning for Cold-start Recommendations"
+- GitHub: ml-production-patterns (2.3k stars)
+- Technical blog: marcusml.dev (20k monthly readers)

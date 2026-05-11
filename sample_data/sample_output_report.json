@@ -1,0 +1,157 @@
+{
+  "report_id": "a3f8c1d2b9e4",
+  "job_title": "Senior Machine Learning Engineer",
+  "generated_at": "2025-10-14T14:32:00Z",
+  "model_used": "llama3-70b-8192",
+  "summary": {
+    "total_evaluated": 5,
+    "shortlisted_count": 2
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "a1b2c3d4",
+      "name": "Marcus Albrecht",
+      "current_title": "Staff ML Engineer",
+      "total_score": 9.1,
+      "decision": "strong_hire",
+      "confidence": 0.95,
+      "summary": "Exceptional ML engineer with 7+ years in large-scale recommendation systems at top-tier tech companies. Exact domain match, staff-level experience, and published research make him an outstanding candidate.",
+      "scores": {
+        "skills_match": 10,
+        "experience_relevance": 10,
+        "education_certs": 9,
+        "project_portfolio": 10,
+        "communication_quality": 9
+      },
+      "key_strengths": [
+        "Staff-level ML experience at Zalando and Spotify — exact domain (recommendations at scale)",
+        "Full MLOps stack: Feast feature store, MLflow, Vertex AI, Kubernetes, TensorRT",
+        "Published RecSys papers + 2.3k-star open source repo demonstrates technical leadership"
+      ],
+      "key_gaps": [
+        "Based in Berlin — relocation/visa logistics needed for London hybrid role",
+        "Rust experience listed but not production ML context",
+        "No AWS SageMaker experience (GCP Vertex AI instead — transferable)"
+      ],
+      "hr_override": null,
+      "flagged_for_review": false
+    },
+    {
+      "rank": 2,
+      "candidate_id": "e5f6a7b8",
+      "name": "Priya Sharma",
+      "current_title": "Senior ML Engineer",
+      "total_score": 8.55,
+      "decision": "strong_hire",
+      "confidence": 0.92,
+      "summary": "Highly qualified Senior ML Engineer with 7 years in e-commerce and FinTech, matching the JD almost perfectly. Strong portfolio with OSS contributions and LLM production experience.",
+      "scores": {
+        "skills_match": 9,
+        "experience_relevance": 10,
+        "education_certs": 10,
+        "project_portfolio": 9,
+        "communication_quality": 8
+      },
+      "key_strengths": [
+        "7 years in exact domains (Shopify e-commerce + Monzo FinTech) — perfect experience match",
+        "Both required certifications: Google Professional ML Engineer + AWS ML Specialty",
+        "Production LLM/RAG experience (+18% search conversion at Shopify)"
+      ],
+      "key_gaps": [
+        "Triton inference server usage at Shopify — unclear if used in production or POC",
+        "No academic publications (vs Rank #1 candidate)",
+        "Resume could better quantify Monzo fraud model business impact"
+      ],
+      "hr_override": null,
+      "flagged_for_review": false
+    },
+    {
+      "rank": 3,
+      "candidate_id": "c9d0e1f2",
+      "name": "Amir Hassan",
+      "current_title": "ML Engineer",
+      "total_score": 6.2,
+      "decision": "hire",
+      "confidence": 0.75,
+      "summary": "Solid ML Engineer with 5 years in FinTech and Healthcare. Meets most requirements but lacks Feast/feature store experience and Spark is still in progress. Good portfolio.",
+      "scores": {
+        "skills_match": 7,
+        "experience_relevance": 7,
+        "education_certs": 6,
+        "project_portfolio": 6,
+        "communication_quality": 7
+      },
+      "key_strengths": [
+        "Strong PyTorch and TensorFlow production experience in regulated domains",
+        "AWS SageMaker deployment with CI/CD pipeline experience",
+        "Healthcare and FinTech domains — adjacent to e-commerce requirements"
+      ],
+      "key_gaps": [
+        "Spark listed as 'learning' — falls short of the production pipeline requirement",
+        "No feature store experience (Feast/Tecton mentioned in JD)",
+        "5 years total — borderline for 'Senior' level seniority requirement"
+      ],
+      "hr_override": null,
+      "flagged_for_review": false
+    },
+    {
+      "rank": 4,
+      "candidate_id": "g3h4i5j6",
+      "name": "James Okafor",
+      "current_title": "Data Scientist",
+      "total_score": 3.45,
+      "decision": "maybe",
+      "confidence": 0.7,
+      "summary": "Data Scientist with ML foundations but significant gaps in production ML engineering. Lacks deep learning, MLOps, and cloud-scale experience required for this senior role.",
+      "scores": {
+        "skills_match": 3,
+        "experience_relevance": 4,
+        "education_certs": 4,
+        "project_portfolio": 3,
+        "communication_quality": 4
+      },
+      "key_strengths": [
+        "4 years in FinTech (Lloyds) — domain adjacent",
+        "Python and scikit-learn foundations",
+        "Evident ambition and initiative for ML transition"
+      ],
+      "key_gaps": [
+        "No production deep learning (PyTorch/TF) experience — only online courses",
+        "No MLOps, feature stores, or cloud ML services experience",
+        "Kaggle portfolio only — no production systems evidence"
+      ],
+      "hr_override": null,
+      "flagged_for_review": false
+    },
+    {
+      "rank": 5,
+      "candidate_id": "k7l8m9n0",
+      "name": "Sophie Chen",
+      "current_title": "Frontend Developer",
+      "total_score": 1.05,
+      "decision": "no_hire",
+      "confidence": 0.97,
+      "summary": "Frontend/full-stack developer with no machine learning experience or relevant qualifications. Does not meet the minimum requirements for this ML Engineer role.",
+      "scores": {
+        "skills_match": 1,
+        "experience_relevance": 1,
+        "education_certs": 2,
+        "project_portfolio": 1,
+        "communication_quality": 3
+      },
+      "key_strengths": [
+        "4 years professional software development experience",
+        "Python listed as a skill (basic level)",
+        "Team lead experience demonstrates some seniority"
+      ],
+      "key_gaps": [
+        "Zero production ML experience — Python listed as 'basic' with no ML libraries",
+        "Frontend/Java background is entirely unrelated to ML engineering",
+        "No education or certifications in ML, statistics, or data science"
+      ],
+      "hr_override": null,
+      "flagged_for_review": false
+    }
+  ]
+}
